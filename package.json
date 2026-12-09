@@ -33,5 +33,15 @@
     "webpack": "^5.76.3",
     "webpack-cli": "^4.10.0",
     "webpack-merge": "^5.8.0"
+  },
+  "overrides": {
+    "@babel/traverse@<7.23.2": "7.23.2",
+    "js-yaml@<3.15.2": "3.15.2"
+  },
+  "pnpm": {
+    "overrides": {
+      "jest-snapshot>@babel/traverse": "7.23.2",
+      "@istanbuljs/load-nyc-config>js-yaml": "3.15.2"
+    }
   }
 }
